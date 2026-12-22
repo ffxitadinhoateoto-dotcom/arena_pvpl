@@ -1,0 +1,465 @@
+<roblox version="4"><Item class="ScreenGui" referent="RBX1"><Properties><string name="Name">ColeteGui</string><bool name="ResetOnSpawn">false</bool><token name="ZIndexBehavior">1</token><token name="ScreenInsets">0</token></Properties><Item class="Frame" referent="RBX2"><Properties><string name="Name">BotoesEsquerda</string><Vector2 name="AnchorPoint"><X>0</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>22</XO><YS>0.5</YS><YO>0</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>70</XO><YS>0</YS><YO>154</YO></UDim2><float name="BackgroundTransparency">1.0000</float></Properties><Item class="UIScale" referent="RBX3"><Properties><string name="Name">UIScale</string><float name="Scale">1.0000</float></Properties></Item><Item class="UIListLayout" referent="RBX4"><Properties><string name="Name">UIListLayout</string><token name="FillDirection">1</token><token name="HorizontalAlignment">0</token><token name="VerticalAlignment">0</token><UDim name="Padding"><S>0</S><O>14</O></UDim><token name="SortOrder">2</token></Properties></Item><Item class="TextButton" referent="RBX5"><Properties><string name="Name">BotaoConfig</string><int name="LayoutOrder">1</int><UDim2 name="Size"><XS>0</XS><XO>70</XO><YS>0</YS><YO>70</YO></UDim2><Color3 name="BackgroundColor3"><R>0.094118</R><G>0.101961</G><B>0.133333</B></Color3><string name="Text"></string><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX6"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>0</S><O>18</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX7"><Properties><string name="Name">UIStroke</string><token name="ApplyStrokeMode">1</token><token name="LineJoinMode">0</token><Color3 name="Color"><R>0.588235</R><G>0.627451</G><B>0.705882</B></Color3><float name="Thickness">2.0000</float></Properties></Item><Item class="UIGradient" referent="RBX8"><Properties><string name="Name">UIGradient</string><float name="Rotation">90.0000</float><ColorSequence name="Color">0 1 1 1 0 1 0.5882 0.5882 0.6275 0 </ColorSequence></Properties></Item><Item class="UIScale" referent="RBX9"><Properties><string name="Name">UIScale</string><float name="Scale">1.0000</float></Properties></Item><Item class="TextLabel" referent="RBX10"><Properties><string name="Name">Legenda</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>1</YS><YO>-6</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>12</YO></UDim2><float name="BackgroundTransparency">1.0000</float><token name="Font">19</token><float name="TextSize">9.0000</float><Color3 name="TextColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><string name="Text">AJUSTES</string><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX11"><Properties><string name="Name">IconeConfig</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>0.5</YS><YO>-7</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>36</XO><YS>0</YS><YO>36</YO></UDim2><float name="BackgroundTransparency">1.0000</float><int name="ZIndex">3</int></Properties><Item class="Frame" referent="RBX12"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>32</XO><YS>0</YS><YO>15</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">7.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX13"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX14"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>35</XO><YS>0</YS><YO>18</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">90.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX15"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX16"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>32</XO><YS>0</YS><YO>21</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">172.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX17"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX18"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>23</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">112.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX19"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX20"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>26</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">52.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX21"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX22"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">135.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX23"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX24"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>26</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-142.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX25"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX26"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>23</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">157.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX27"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX28"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>21</XO><YS>0</YS><YO>32</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">97.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX29"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX30"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>35</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">180.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX31"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX32"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>15</XO><YS>0</YS><YO>32</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-97.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX33"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX34"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>13</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-157.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX35"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX36"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>10</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">142.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX37"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX38"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>30</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-135.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX39"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX40"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>26</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-52.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX41"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX42"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>23</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-112.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX43"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX44"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>4</XO><YS>0</YS><YO>21</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-172.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX45"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX46"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>1</XO><YS>0</YS><YO>18</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-90.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX47"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX48"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>4</XO><YS>0</YS><YO>15</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-7.7035</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX49"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX50"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>13</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-67.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX51"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX52"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>10</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-127.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX53"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX54"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-45.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX55"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX56"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>10</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">37.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX57"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX58"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>13</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-22.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX59"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX60"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>15</XO><YS>0</YS><YO>4</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-82.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX61"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX62"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>1</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX63"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX64"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>21</XO><YS>0</YS><YO>4</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">82.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX65"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX66"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>23</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">22.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX67"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX68"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>26</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-37.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX69"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX70"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">45.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX71"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX72"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>10</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">127.2965</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX73"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX74"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>13</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">67.5000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX75"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX76"><Properties><string name="Name">Furo</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>18</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>9</XO><YS>0</YS><YO>9</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">1.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX77"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX78"><Properties><string name="Name">UIStroke</string><token name="ApplyStrokeMode">1</token><token name="LineJoinMode">0</token><Color3 name="Color"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="Thickness">2.4000</float></Properties></Item></Item></Item></Item><Item class="TextButton" referent="RBX79"><Properties><string name="Name">BotaoColete</string><int name="LayoutOrder">2</int><UDim2 name="Size"><XS>0</XS><XO>70</XO><YS>0</YS><YO>70</YO></UDim2><Color3 name="BackgroundColor3"><R>0.094118</R><G>0.101961</G><B>0.133333</B></Color3><string name="Text"></string><bool name="AutoButtonColor">false</bool><int name="ZIndex">2</int></Properties><Item class="UICorner" referent="RBX80"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>0</S><O>18</O></UDim></Properties></Item><Item class="UIStroke" referent="RBX81"><Properties><string name="Name">UIStroke</string><token name="ApplyStrokeMode">1</token><token name="LineJoinMode">0</token><Color3 name="Color"><R>0.27451</R><G>0.666667</G><B>1.0</B></Color3><float name="Thickness">2.0000</float></Properties></Item><Item class="UIGradient" referent="RBX82"><Properties><string name="Name">UIGradient</string><float name="Rotation">90.0000</float><ColorSequence name="Color">0 1 1 1 0 1 0.5882 0.5882 0.6275 0 </ColorSequence></Properties></Item><Item class="UIScale" referent="RBX83"><Properties><string name="Name">UIScale</string><float name="Scale">1.0000</float></Properties></Item><Item class="TextLabel" referent="RBX84"><Properties><string name="Name">Legenda</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>1</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>1</YS><YO>-6</YO></UDim2><UDim2 name="Size"><XS>1</XS><XO>0</XO><YS>0</YS><YO>12</YO></UDim2><float name="BackgroundTransparency">1.0000</float><token name="Font">19</token><float name="TextSize">9.0000</float><Color3 name="TextColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><string name="Text">COLETE</string><int name="ZIndex">3</int></Properties></Item><Item class="Frame" referent="RBX85"><Properties><string name="Name">IconeColete</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0.5</XS><XO>0</XO><YS>0.5</YS><YO>-7</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>36</XO><YS>0</YS><YO>36</YO></UDim2><float name="BackgroundTransparency">1.0000</float><int name="ZIndex">3</int></Properties><Item class="Frame" referent="RBX86"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>12</XO><YS>0</YS><YO>2</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX87"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX88"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>14</XO><YS>0</YS><YO>5</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">81.8699</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX89"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX90"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>16</XO><YS>0</YS><YO>8</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">37.8750</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX91"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX92"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>20</XO><YS>0</YS><YO>8</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-37.8750</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX93"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX94"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>22</XO><YS>0</YS><YO>5</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-81.8699</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX95"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX96"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>24</XO><YS>0</YS><YO>2</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX97"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX98"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>26</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>10</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">87.3974</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX99"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX100"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>27</XO><YS>0</YS><YO>12</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">70.0169</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX101"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX102"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>15</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">26.5651</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX103"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX104"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>31</XO><YS>0</YS><YO>24</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>19</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">92.4896</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX105"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX106"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>30</XO><YS>0</YS><YO>33</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>5</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">144.4623</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX107"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX108"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>34</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>23</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">180.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX109"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX110"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>33</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>5</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-144.4623</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX111"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX112"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>5</XO><YS>0</YS><YO>24</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>19</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-92.4896</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX113"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX114"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>6</XO><YS>0</YS><YO>15</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>6</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-26.5651</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX115"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX116"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>9</XO><YS>0</YS><YO>12</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>7</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-70.0169</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX117"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX118"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>10</XO><YS>0</YS><YO>6</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>10</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">-87.3974</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX119"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX120"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>22</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>26</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">90.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX121"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX122"><Properties><string name="Name">Linha</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>18</XO><YS>0</YS><YO>20</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>28</XO><YS>0</YS><YO>2</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX123"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>1</S><O>0</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX124"><Properties><string name="Name">Bolso</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>11</XO><YS>0</YS><YO>27</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>6</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX125"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>0</S><O>2</O></UDim></Properties></Item></Item><Item class="Frame" referent="RBX126"><Properties><string name="Name">Bolso</string><Vector2 name="AnchorPoint"><X>0.5</X><Y>0.5</Y></Vector2><UDim2 name="Position"><XS>0</XS><XO>25</XO><YS>0</YS><YO>27</YO></UDim2><UDim2 name="Size"><XS>0</XS><XO>8</XO><YS>0</YS><YO>6</YO></UDim2><float name="Rotation">0.0000</float><Color3 name="BackgroundColor3"><R>1.0</R><G>1.0</G><B>1.0</B></Color3><float name="BackgroundTransparency">0.0000</float><int name="BorderSizePixel">0</int><int name="ZIndex">3</int></Properties><Item class="UICorner" referent="RBX127"><Properties><string name="Name">UICorner</string><UDim name="CornerRadius"><S>0</S><O>2</O></UDim></Properties></Item></Item></Item></Item></Item><Item class="LocalScript" referent="RBX128"><Properties><string name="Name">ColeteScript</string><ProtectedString name="Source"><![CDATA[local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+local Lighting = game:GetService("Lighting")
+local Workspace = game:GetService("Workspace")
+local StarterGui = game:GetService("StarterGui")
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+local camera = Workspace.CurrentCamera
+
+local CONFIG = {
+	GuiName = "ColeteGui",
+	RemoteName = "AtivarColete",
+	SoundId = "rbxassetid://9119720940",
+	VolumePresets = { 0.3, 0.7, 1.0 },
+	DefaultVolumeIndex = 2,
+	ButtonSize = UDim2.fromOffset(70, 70),
+	ButtonGap = 14,
+	LeftOffset = 22,
+	Colors = {
+		BaseBg = Color3.fromRGB(24, 26, 34),
+		HoverBg = Color3.fromRGB(36, 40, 52),
+		ActiveBg = Color3.fromRGB(48, 53, 70),
+		UsedBg = Color3.fromRGB(42, 42, 46),
+		PanelBg = Color3.fromRGB(16, 16, 19),
+		ItemBg = Color3.fromRGB(22, 22, 27),
+		BaseStroke = Color3.fromRGB(255, 255, 255),
+		UsedStroke = Color3.fromRGB(120, 120, 125),
+		BaseIcon = Color3.fromRGB(255, 255, 255),
+		UsedIcon = Color3.fromRGB(135, 135, 140),
+	},
+}
+
+local function tween(instance, info, props)
+	local anim = TweenService:Create(instance, info, props)
+	anim:Play()
+	return anim
+end
+
+local function makeRound(parent, radius)
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = radius or UDim.new(1, 0)
+	corner.Parent = parent
+	return corner
+end
+
+local function makeStroke(parent, thickness, color)
+	local stroke = Instance.new("UIStroke")
+	stroke.ApplyStrokeMode = Enum.UIStrokeMode.Border
+	stroke.LineJoinMode = Enum.LineJoinMode.Round
+	stroke.Thickness = thickness or 2.5
+	stroke.Color = color or CONFIG.Colors.BaseStroke
+	stroke.Transparency = 0
+	stroke.Parent = parent
+	return stroke
+end
+
+local function enviarNotificacao(titulo, texto, duracao)
+	pcall(function()
+		StarterGui:SetCore("SendNotification", {
+			Title = titulo,
+			Text = texto,
+			Duration = duracao or 4,
+		})
+	end)
+end
+
+-- A GUI já existe no modelo; o script fica dentro dela
+local screenGui = script.Parent
+screenGui.IgnoreGuiInset = true
+
+-- Estado original de Lighting / Câmera
+local origShadows = Lighting.GlobalShadows
+local origBrightness = Lighting.Brightness
+local origExposure = Lighting.ExposureCompensation
+local origFov = camera and camera.FieldOfView or 70
+
+local antiLagCache = {
+	materiais = {},
+	efeitos = {},
+}
+
+local function aplicarAntiLag(ativar)
+	if ativar then
+		Lighting.GlobalShadows = false
+		for _, obj in ipairs(Workspace:GetDescendants()) do
+			if obj:IsA("BasePart") and obj.Material ~= Enum.Material.SmoothPlastic then
+				if antiLagCache.materiais[obj] == nil then
+					antiLagCache.materiais[obj] = obj.Material
+				end
+				obj.Material = Enum.Material.SmoothPlastic
+			elseif obj:IsA("ParticleEmitter") or obj:IsA("Trail") or obj:IsA("Beam")
+				or obj:IsA("Fire") or obj:IsA("Smoke") or obj:IsA("Sparkles") then
+				if antiLagCache.efeitos[obj] == nil then
+					antiLagCache.efeitos[obj] = obj.Enabled
+				end
+				obj.Enabled = false
+			end
+		end
+	else
+		Lighting.GlobalShadows = origShadows
+		for obj, mat in pairs(antiLagCache.materiais) do
+			if obj and obj.Parent then
+				obj.Material = mat
+			end
+		end
+		for obj, enabled in pairs(antiLagCache.efeitos) do
+			if obj and obj.Parent then
+				obj.Enabled = enabled
+			end
+		end
+		table.clear(antiLagCache.materiais)
+		table.clear(antiLagCache.efeitos)
+	end
+end
+
+-- Áudio
+local somAtivo = true
+local volumeIndex = CONFIG.DefaultVolumeIndex
+local volumeAtual = CONFIG.VolumePresets[volumeIndex]
+
+local somClique = Instance.new("Sound")
+somClique.Name = "SomAtivarColete"
+somClique.SoundId = CONFIG.SoundId
+somClique.Volume = volumeAtual
+somClique.Parent = screenGui
+
+local function tocarSom()
+	if not somAtivo then return end
+	somClique.Volume = volumeAtual
+	somClique.TimePosition = 0
+	somClique:Play()
+end
+
+-- Botões que já vêm montados no modelo
+local stack = screenGui:WaitForChild("BotoesEsquerda")
+local stackScale = stack:WaitForChild("UIScale")
+
+local botaoConfig = stack:WaitForChild("BotaoConfig")
+local scaleConfig = botaoConfig:WaitForChild("UIScale")
+local gearHolder = botaoConfig:WaitForChild("IconeConfig")
+
+local botaoColete = stack:WaitForChild("BotaoColete")
+local bordaColete = botaoColete:WaitForChild("UIStroke")
+local scaleColete = botaoColete:WaitForChild("UIScale")
+local legendaColete = botaoColete:WaitForChild("Legenda")
+local iconeColete = botaoColete:WaitForChild("IconeColete")
+
+-- 3) PAINEL DE CONFIGURAÇÕES COM SCROLL
+local painelPosPadrao = UDim2.new(0, CONFIG.LeftOffset + CONFIG.ButtonSize.X.Offset + 14, 0.5, 0)
+local painelTamanhoAberto = UDim2.fromOffset(235, 290)
+
+local painel = Instance.new("Frame")
+painel.Name = "PainelConfig"
+painel.AnchorPoint = Vector2.new(0, 0.5)
+painel.Position = painelPosPadrao
+painel.Size = UDim2.fromOffset(0, painelTamanhoAberto.Y.Offset)
+painel.ClipsDescendants = true
+painel.Visible = false
+painel.BackgroundColor3 = CONFIG.Colors.PanelBg
+painel.BackgroundTransparency = 0.06
+painel.ZIndex = 10
+painel.Parent = screenGui
+
+makeRound(painel, UDim.new(0, 12))
+makeStroke(painel, 1.8, CONFIG.Colors.BaseStroke)
+
+local padding = Instance.new("UIPadding")
+padding.PaddingTop = UDim.new(0, 12)
+padding.PaddingBottom = UDim.new(0, 12)
+padding.PaddingLeft = UDim.new(0, 12)
+padding.PaddingRight = UDim.new(0, 12)
+padding.Parent = painel
+
+local titulo = Instance.new("TextLabel")
+titulo.Size = UDim2.new(1, 0, 0, 20)
+titulo.BackgroundTransparency = 1
+titulo.Font = Enum.Font.GothamBold
+titulo.TextSize = 13
+titulo.TextXAlignment = Enum.TextXAlignment.Left
+titulo.TextColor3 = CONFIG.Colors.BaseIcon
+titulo.Text = "CONFIGURAÇÕES"
+titulo.ZIndex = 11
+titulo.Parent = painel
+
+local lista = Instance.new("ScrollingFrame")
+lista.Position = UDim2.fromOffset(0, 28)
+lista.Size = UDim2.new(1, 0, 1, -28)
+lista.BackgroundTransparency = 1
+lista.BorderSizePixel = 0
+lista.ScrollBarThickness = 3
+lista.CanvasSize = UDim2.fromOffset(0, 0)
+lista.AutomaticCanvasSize = Enum.AutomaticSize.Y
+lista.ZIndex = 11
+lista.Parent = painel
+
+local listaLayout = Instance.new("UIListLayout")
+listaLayout.Padding = UDim.new(0, 8)
+listaLayout.SortOrder = Enum.SortOrder.LayoutOrder
+listaLayout.Parent = lista
+
+local function criarOpcaoBotao(texto, ordem)
+	local b = Instance.new("TextButton")
+	b.LayoutOrder = ordem
+	b.Size = UDim2.new(1, -6, 0, 32)
+	b.BackgroundColor3 = CONFIG.Colors.ItemBg
+	b.Font = Enum.Font.GothamMedium
+	b.TextSize = 12
+	b.TextColor3 = CONFIG.Colors.BaseIcon
+	b.Text = texto
+	b.AutoButtonColor = false
+	b.ZIndex = 12
+	b.Parent = lista
+	makeRound(b, UDim.new(0, 8))
+	makeStroke(b, 1.2, CONFIG.Colors.UsedStroke)
+	return b
+end
+
+local btnAntiLag = criarOpcaoBotao("Anti-Lag: DESLIGADO", 1)
+local btnLuz = criarOpcaoBotao("Luz: Padrão", 2)
+local btnSombras = criarOpcaoBotao("Sombras: " .. (origShadows and "LIGADO" or "DESLIGADO"), 3)
+local btnFov = criarOpcaoBotao("FOV: " .. math.round(origFov), 4)
+local toggleSom = criarOpcaoBotao("Som: LIGADO", 5)
+local btnVolume = criarOpcaoBotao("Volume: 70%", 6)
+local btnTamanho = criarOpcaoBotao("Tamanho: Médio", 7)
+local btnVisibilidade = criarOpcaoBotao("Colete HUD: VISÍVEL", 8)
+local btnReset = criarOpcaoBotao("Resetar tudo", 9)
+
+local painelAberto = false
+local panelInfo = TweenInfo.new(0.2, Enum.EasingStyle.Quart, Enum.EasingDirection.Out)
+
+local function setPainel(aberto)
+	painelAberto = aberto
+	if aberto then
+		painel.Visible = true
+		tween(painel, panelInfo, { Size = painelTamanhoAberto })
+		tween(gearHolder, panelInfo, { Rotation = 90 })
+		tween(botaoConfig, panelInfo, { BackgroundColor3 = CONFIG.Colors.ActiveBg })
+	else
+		local anim = tween(painel, panelInfo, { Size = UDim2.fromOffset(0, painelTamanhoAberto.Y.Offset) })
+		tween(gearHolder, panelInfo, { Rotation = 0 })
+		tween(botaoConfig, panelInfo, { BackgroundColor3 = CONFIG.Colors.BaseBg })
+		anim.Completed:Once(function()
+			if not painelAberto then
+				painel.Visible = false
+			end
+		end)
+	end
+end
+
+-- Anti-Lag
+local antiLagAtivo = false
+btnAntiLag.MouseButton1Click:Connect(function()
+	antiLagAtivo = not antiLagAtivo
+	aplicarAntiLag(antiLagAtivo)
+	btnAntiLag.Text = antiLagAtivo and "Anti-Lag: LIGADO" or "Anti-Lag: DESLIGADO"
+	btnSombras.Text = "Sombras: " .. (Lighting.GlobalShadows and "LIGADO" or "DESLIGADO")
+	tocarSom()
+end)
+
+-- Nível de Luz
+local niveisLuz = {
+	{ nome = "Baixo", brilho = math.max(0.5, origBrightness * 0.55), exp = -0.35 },
+	{ nome = "Padrão", brilho = origBrightness, exp = origExposure },
+	{ nome = "Alto", brilho = origBrightness + 1.1, exp = origExposure + 0.35 },
+}
+local luzIndex = 2
+btnLuz.MouseButton1Click:Connect(function()
+	luzIndex = (luzIndex % #niveisLuz) + 1
+	local nivel = niveisLuz[luzIndex]
+	Lighting.Brightness = nivel.brilho
+	Lighting.ExposureCompensation = nivel.exp
+	btnLuz.Text = "Luz: " .. nivel.nome
+	tocarSom()
+end)
+
+-- Sombras
+btnSombras.MouseButton1Click:Connect(function()
+	Lighting.GlobalShadows = not Lighting.GlobalShadows
+	btnSombras.Text = "Sombras: " .. (Lighting.GlobalShadows and "LIGADO" or "DESLIGADO")
+	tocarSom()
+end)
+
+-- FOV
+local fovs = { 70, 80, 90 }
+local fovIndex = 1
+btnFov.MouseButton1Click:Connect(function()
+	fovIndex = (fovIndex % #fovs) + 1
+	local valor = fovs[fovIndex]
+	if camera then
+		camera.FieldOfView = valor
+	end
+	btnFov.Text = "FOV: " .. valor
+	tocarSom()
+end)
+
+-- Som & Volume
+local function atualizarLabelsAudio()
+	if somAtivo then
+		toggleSom.Text = "Som: LIGADO"
+		btnVolume.Text = string.format("Volume: %d%%", math.round(volumeAtual * 100))
+	else
+		toggleSom.Text = "Som: DESLIGADO"
+		btnVolume.Text = "Volume: 0%"
+	end
+end
+
+toggleSom.MouseButton1Click:Connect(function()
+	somAtivo = not somAtivo
+	atualizarLabelsAudio()
+	tocarSom()
+end)
+
+btnVolume.MouseButton1Click:Connect(function()
+	volumeIndex = (volumeIndex % #CONFIG.VolumePresets) + 1
+	volumeAtual = CONFIG.VolumePresets[volumeIndex]
+	somAtivo = true
+	atualizarLabelsAudio()
+	tocarSom()
+end)
+
+-- Tamanho dos botões
+local escalas = {
+	{ nome = "Pequeno", valor = 0.85 },
+	{ nome = "Médio", valor = 1.0 },
+	{ nome = "Grande", valor = 1.18 },
+}
+local escalaIndex = 2
+btnTamanho.MouseButton1Click:Connect(function()
+	escalaIndex = (escalaIndex % #escalas) + 1
+	local atual = escalas[escalaIndex]
+	tween(stackScale, panelInfo, { Scale = atual.valor })
+	btnTamanho.Text = "Tamanho: " .. atual.nome
+	tocarSom()
+end)
+
+-- Visibilidade do botão Colete
+local coleteVisivel = true
+btnVisibilidade.MouseButton1Click:Connect(function()
+	coleteVisivel = not coleteVisivel
+	botaoColete.Visible = coleteVisivel
+	btnVisibilidade.Text = coleteVisivel and "Colete HUD: VISÍVEL" or "Colete HUD: OCULTO"
+	tocarSom()
+end)
+
+-- Resetar tudo
+btnReset.MouseButton1Click:Connect(function()
+	if antiLagAtivo then
+		antiLagAtivo = false
+		aplicarAntiLag(false)
+	end
+	luzIndex = 2
+	Lighting.Brightness = origBrightness
+	Lighting.ExposureCompensation = origExposure
+	Lighting.GlobalShadows = origShadows
+	fovIndex = 1
+	if camera then
+		camera.FieldOfView = origFov
+	end
+	escalaIndex = 2
+	volumeIndex = CONFIG.DefaultVolumeIndex
+	somAtivo = true
+	volumeAtual = CONFIG.VolumePresets[volumeIndex]
+	coleteVisivel = true
+
+	botaoColete.Visible = true
+	tween(stackScale, panelInfo, { Scale = 1.0 })
+
+	btnAntiLag.Text = "Anti-Lag: DESLIGADO"
+	btnLuz.Text = "Luz: Padrão"
+	btnSombras.Text = "Sombras: " .. (origShadows and "LIGADO" or "DESLIGADO")
+	btnFov.Text = "FOV: " .. math.round(origFov)
+	btnTamanho.Text = "Tamanho: Médio"
+	btnVisibilidade.Text = "Colete HUD: VISÍVEL"
+	atualizarLabelsAudio()
+	tocarSom()
+end)
+
+-- Interações do botão Configurações
+local hoverInfo = TweenInfo.new(0.14, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+local pressInfo = TweenInfo.new(0.08, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+
+botaoConfig.MouseEnter:Connect(function()
+	if not painelAberto then
+		tween(botaoConfig, hoverInfo, { BackgroundColor3 = CONFIG.Colors.HoverBg })
+	end
+	tween(scaleConfig, hoverInfo, { Scale = 1.06 })
+end)
+
+botaoConfig.MouseLeave:Connect(function()
+	if not painelAberto then
+		tween(botaoConfig, hoverInfo, { BackgroundColor3 = CONFIG.Colors.BaseBg })
+	end
+	tween(scaleConfig, hoverInfo, { Scale = 1 })
+end)
+
+botaoConfig.MouseButton1Down:Connect(function()
+	tween(scaleConfig, pressInfo, { Scale = 0.92 })
+end)
+
+botaoConfig.MouseButton1Click:Connect(function()
+	tween(scaleConfig, hoverInfo, { Scale = 1.06 })
+	tocarSom()
+	setPainel(not painelAberto)
+end)
+
+-- Interações do botão Colete
+local coleteAtivado = false
+local remote = ReplicatedStorage:WaitForChild(CONFIG.RemoteName, 10)
+local usedInfo = TweenInfo.new(0.25, Enum.EasingStyle.Quad, Enum.EasingDirection.Out)
+
+local function aplicarVisualColeteUsado()
+	tween(botaoColete, usedInfo, {
+		BackgroundColor3 = CONFIG.Colors.UsedBg,
+		BackgroundTransparency = 0.35,
+	})
+	tween(bordaColete, usedInfo, { Color = CONFIG.Colors.UsedStroke })
+	tween(scaleColete, usedInfo, { Scale = 1 })
+	tween(legendaColete, usedInfo, { TextColor3 = CONFIG.Colors.UsedIcon })
+	legendaColete.Text = "EQUIPADO"
+
+	for _, parte in ipairs(iconeColete:GetChildren()) do
+		tween(parte, usedInfo, { BackgroundColor3 = CONFIG.Colors.UsedIcon })
+	end
+end
+
+botaoColete.MouseEnter:Connect(function()
+	if coleteAtivado then return end
+	tween(botaoColete, hoverInfo, { BackgroundColor3 = CONFIG.Colors.HoverBg })
+	tween(scaleColete, hoverInfo, { Scale = 1.06 })
+end)
+
+botaoColete.MouseLeave:Connect(function()
+	if coleteAtivado then return end
+	tween(botaoColete, hoverInfo, { BackgroundColor3 = CONFIG.Colors.BaseBg })
+	tween(scaleColete, hoverInfo, { Scale = 1 })
+end)
+
+botaoColete.MouseButton1Down:Connect(function()
+	if coleteAtivado then return end
+	tween(scaleColete, pressInfo, { Scale = 0.92 })
+end)
+
+botaoColete.MouseButton1Click:Connect(function()
+	if coleteAtivado then return end
+	coleteAtivado = true
+
+	botaoColete.Active = false
+	if pcall(function() return botaoColete.Interactable end) then
+		botaoColete.Interactable = false
+	end
+
+	tocarSom()
+
+	if remote and remote:IsA("RemoteEvent") then
+		remote:FireServer()
+		enviarNotificacao("Colete", "Colete Equipado com sucesso!", 4)
+	else
+		warn("[ColeteGui] RemoteEvent '" .. CONFIG.RemoteName .. "' não encontrado em ReplicatedStorage.")
+	end
+
+	aplicarVisualColeteUsado()
+end)
+]]></ProtectedString></Properties></Item></Item></roblox>
